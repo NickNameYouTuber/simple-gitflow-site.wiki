@@ -1,1 +1,18 @@
-Welcome to the simple-gitflow-site wiki!
+# О программе
+Сайт профиль
+
+# Что делает
+Отображает страницу с профилем человека
+
+# Разработчик
+NI Corp.
+
+Почта: [nicktaser@yandex.ru](mailto:nicktaser@yandex.ru)
+
+# Дополнительный раздел
+## Задачи по порядку
+1. Добавление CHANGELOG.md
+2. Создание сайта
+3. Добавление шпаргалок
+4. Добавление README.md
+5. Добавление install.md
